@@ -39,6 +39,8 @@
         <permission name="android.permission.ACCESS_BACKGROUND_LOCATION" fixed="false"/>
         <!-- Battery Widget -->
         <permission name="android.permission.BLUETOOTH_CONNECT" fixed="false"/>
+        <!-- Activity Recognition -->
+        <permission name="android.permission.ACTIVITY_RECOGNITION" fixed="false"/>
     </exception>
 
     <exception package="com.google.android.GoogleCamera">
@@ -68,8 +70,8 @@
         <permission name="android.permission.ACTIVITY_RECOGNITION" fixed="false"/>
         <!-- Notifications -->
         <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
-        <!-- Used by Bluetooth Module to collect bluetooth info -->
-        <permission name="android.permission.BLUETOOTH_CONNECT" fixed="false"/>
+        <!-- Access local network for Spectrum Speedboost router discovery and control -->
+        <permission name="android.permission.ACCESS_LOCAL_NETWORK" fixed="false"/>
     </exception>
 
     <exception package="com.google.android.apps.setupwizard.searchselector">
@@ -88,6 +90,8 @@
         <!-- Call logs -->
         <permission name="android.permission.READ_CALL_LOG" fixed="false"/>
         <permission name="android.permission.WRITE_CALL_LOG" fixed="false"/>
+        <!-- Calendars -->
+        <permission name="android.permission.READ_CALENDAR" fixed="false"/>
         <!-- Used to set up a Wi-Fi P2P network -->
         <permission name="android.permission.NEARBY_WIFI_DEVICES" fixed="false"/>
         <!-- Notifications -->
@@ -98,8 +102,6 @@
             package="com.verizon.mips.services">
         <!-- Call -->
         <permission name="android.permission.PROCESS_OUTGOING_CALLS" fixed="false"/>
-        <!-- Phone -->
-        <permission name="android.permission.READ_PHONE_STATE" fixed="false"/>
         <!-- SMS -->
         <permission name="android.permission.RECEIVE_SMS" fixed="false"/>
     </exception>
@@ -123,15 +125,15 @@
     </exception>
 
     <exception package="com.google.android.apps.accessibility.voiceaccess">
-        <!-- Voice Access: A11y app to allow users to setup & control their devices with voice -->
-        <!-- Approved android bug for pregrant permissions: b/182307492 -->
+        <!-- Voice Access: A11y app to allow users to setup & control their devices with voice -->
+        <!-- Approved android bug for pregrant permissions: b/182307492 -->
 
         <!-- Phone state to turn off Voice Access when user is in a phone call -->
         <permission name="android.permission.READ_PHONE_STATE" fixed="false"/>
 
         <!-- Microphone: To hear user's voice commands -->
         <permission name="android.permission.RECORD_AUDIO" fixed="false"/>
-    </exception>
+    </exception>
     <exception
         package="com.google.android.deskclock">
         <!-- Notifications -->
@@ -167,6 +169,7 @@
     <exception
         package="com.google.android.apps.privacy.wildlife">
         <permission name="android.permission.READ_PHONE_STATE" fixed="false"/>
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
     </exception>
 </exceptions>
 
