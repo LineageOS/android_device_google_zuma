@@ -1,5 +1,4 @@
 dump_hal(hal_confirmationui)
-dump_hal(hal_telephony)
 dump_hal(hal_uwb)
 
 binder_call(dumpstate, aocxd)
