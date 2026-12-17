@@ -321,6 +321,7 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
+    DeviceAsWebcamZuma \
     DMServiceOverlayProductZuma \
     EuiccSupportPixelOverlay \
     FrameworkResOverlayProductZuma \
@@ -337,7 +338,6 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlayCommon \
     PixelConnectivityOverlay2023 \
     PixelDisplayServiceOverlayProductZuma \
-    PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
     PixelWifiOverlay2024_midyearZuma \
     SafetyRegulatoryInfoOverlayProductZuma \
